@@ -1,0 +1,7 @@
+const appointP = require('../controller/controller');
+const express = require('express');
+const router = express.Router();
+
+router.post('/addPatient', appointP);
+
+module.exports = router;
